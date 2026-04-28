@@ -1,0 +1,8 @@
+faster-whisper>=1.2
+rapidfuzz>=3
+gradio>=6
+pandas>=2
+google-genai>=1.0
+anthropic>=0.96
+python-dotenv>=1
+yt-dlp>=2025.1

@@ -1,0 +1,64 @@
+# Secrets — NO commitear
+.env
+*.env.local
+
+# Material crudo (videos pesados, no entran en git)
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.m4v
+*.M4V
+*.wav
+*.mp3
+proxies/
+
+# Outputs generados (regenerables desde transcripts + highlights.json)
+guion_*.csv
+guion_*_refined.csv
+reel_*.xml
+reel_*.fcpxml
+primer_corte_*.mp4
+tmp_prompt.txt
+
+# Análisis con datos del proyecto (no del template)
+transcripts/*.json
+features/*.json
+analysis/highlights.json
+analysis/last_prompt.txt
+analysis/last_llm_response.txt
+analysis/history/
+
+# Outputs por proyecto (datos específicos)
+outputs_*/
+_quarantine/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# IDE / OS / Claude Code
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Whisper / models cache
+*.pt
+*.bin
+.cache/
+models/
+
+# Logs / temporales
+*.log
+*.tmp
+~$*
